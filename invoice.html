@@ -80,6 +80,41 @@ th {
   margin-top: 10px;
   width: 100px;
 }
+  .num-tex,
+      .sub,
+      .num-tex1 {
+        font-weight: bold;
+        color: rgb(3, 3, 3);
+        font-style: oblique;
+        white-space: nowrap;
+        text-align: center;
+      }
+
+      .num-tex,
+      .num-tex1 {
+        font-size: 14px;
+      }
+
+      .sub {
+        font-size: 16px;
+        flex: 1;
+      }
+
+      /* الشاشات الصغيرة */
+      @media (max-width: 600px) {
+        .header-info {
+          gap: 4px;
+        }
+
+        .num-tex,
+        .num-tex1 {
+          font-size: 9px;
+        }
+
+        .sub {
+          font-size: 10px;
+        }
+      }
 .signature {
   text-align: center;
   font-weight: bold;
@@ -130,9 +165,15 @@ button:hover {
      <img src="ff.png"> 
   </div>
 <br>
-  <div class="sub">مؤسسة الشهري للتخليص الجمركي</div>
+ <div class="header-info">
+        <div class="num-tex">السجل التجاري: 2051251599</div>
 
+        <div class="sub">مؤسسة الشهري للتخليص الجمركي</div>
+
+        <div class="num-tex1">الرقم الضريبي: 3118908325</div>
+      </div>
   <table>
+    <tr><th> الفاتورة</th><td>310</td></tr>
     <tr><th>اسم المنفذ</th><td id="port"></td></tr>
     <tr><th>رقم البيان</th><td id="declaration"></td></tr>
     <tr><th>التاريخ</th><td id="date"></td></tr>
