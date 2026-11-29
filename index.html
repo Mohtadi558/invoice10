@@ -77,8 +77,6 @@ button:hover {
      <option>جسر الملك فهد</option>
   </select>
 
- 
-
   <label>رقم البيان:</label>
   <input type="text" id="declaration">
 
@@ -126,7 +124,6 @@ function addCar() {
 
 function generateInvoice() {
   const port = document.getElementById("port").value;
-  const invoiceNumber = document.getElementById("invoiceNumber").value.trim();
   const declaration = document.getElementById("declaration").value;
   const date = document.getElementById("date").value;
 
@@ -141,7 +138,7 @@ function generateInvoice() {
     });
   });
 
-  const data = { invoiceNumber, port, declaration, date, carsData };
+  const data = { port, declaration, date, carsData };
   localStorage.setItem("invoiceData", JSON.stringify(data));
   window.location.href = "invoice.html";
 }
