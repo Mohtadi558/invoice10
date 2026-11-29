@@ -208,7 +208,7 @@ body {
         <div class="num-tex1">الرقم الضريبي: 3118908325</div>
       </div>
   <table>
-    <tr><th> الفاتورة</th><td>310</td></tr>
+    <tr><th>رقم الفاتورة</th><td id="invoiceNumber"></td></tr>
     <tr><th>اسم المنفذ</th><td id="port"></td></tr>
     <tr><th>رقم البيان</th><td id="declaration"></td></tr>
     <tr><th>التاريخ</th><td id="date"></td></tr>
@@ -255,6 +255,7 @@ body {
 window.onload = () => {
   const data = JSON.parse(localStorage.getItem("invoiceData"));
   if (!data) return;
+  document.getElementById("invoiceNumber").textContent = data.invoiceNumber || "";
   document.getElementById("port").textContent = data.port;
   document.getElementById("declaration").textContent = data.declaration;
   document.getElementById("date").textContent = data.date;
